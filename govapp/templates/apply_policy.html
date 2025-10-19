@@ -1,0 +1,1116 @@
+    <!DOCTYPE html>
+    <html lang="en">
+
+
+    <!-- Mirrored from bracketweb.com/insuba-html/login by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 20 Feb 2025 08:12:15 GMT -->
+    <head>
+        <style>
+            .disabilityCertificateDiv {
+    display: none; /* Hidden by default */
+}
+
+#disYes:checked ~ .disabilityCertificateDiv {
+    display: block; /* Show when Yes is checked */
+}
+        </style>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Login || Insuba || HTML Template Is The Perfect Solution For Any Type Of Insurance Company</title>
+        <!-- favicons Icons -->
+        <link rel="apple-touch-icon" sizes="180x180" href="/static/assets/images/favicons/apple-touch-icon.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/static/assets/images/favicons/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/static/assets/images/favicons/favicon-16x16.png" />
+        <link rel="manifest" href="/static/assets/images/favicons/site.webmanifest" />
+        <meta name="description" content="Insuba is the perfect solution for any type of insurance company. This HTML template is specially created for insurance, car insurance, health insurance, life insurance, insurance agencies, agents, finance, loans, and all insurance companies related to any business website." />
+
+        <!-- fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com/">
+        <link rel="preconnect" href="https://fonts.g/static.com/" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&amp;display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="/static/assets/vendors/bootstrap/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/bootstrap-select/bootstrap-select.min.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/animate/animate.min.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/fontawesome/css/all.min.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/jquery-ui/jquery-ui.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/jarallax/jarallax.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/jquery-magnific-popup/jquery.magnific-popup.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/nouislider/nouislider.min.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/nouislider/nouislider.pips.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/ion.rangeSlider/css/ion.rangeSlider.min.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/tiny-slider/tiny-slider.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/insuba-icons/style.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/owl-carousel/css/owl.carousel.min.css" />
+        <link rel="stylesheet" href="/static/assets/vendors/owl-carousel/css/owl.theme.default.min.css" />
+
+        <!-- template styles -->
+        <link rel="stylesheet" href="/static/assets/css/insuba.css" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+
+    <body class="custom-cursor">
+
+        <div class="custom-cursor__cursor"></div>
+        <div class="custom-cursor__cursor-two"></div>
+
+    <!--    <div class="preloader">-->
+    <!--        <div class="preloader__image" style="background-image: url(/static/assets/images/loader.png);"></div>-->
+    <!--    </div>-->
+        <!-- /.preloader -->
+        <div class="page-wrapper">
+            {% include "nav.html" %}
+                    <section class="login-page section-space-top section-space-bottom2">
+                <div class="container">
+                    <div class="login-page__inner">
+                        <div class="login-page__row row">
+                            <div class="col-lg-8 mx-auto wow fadeInUp" data-wow-duration="1500ms" data-wow-delay="500ms">
+                                <div class="login-page__wrap register__wrap">
+                                    <h4 class="login-page__wrap__title">Application Form For {{data.Name}}</h4>
+                                    <form class="login-page__form" method="post" action="/add_application/{{ newcat.id }}" enctype="multipart/form-data">
+                                        {% csrf_token %}
+                                        <div id="form-errors" style="color:red; margin-bottom:15px;"></div>
+
+    <!-- Existing form fields with added validation attributes -->
+    <div class="login-page__form-input-box">
+        <input type="text" name="name" placeholder="Full Name *" required>
+        <input type="hidden" name="pid" value="{{ pid }}">
+    </div>
+
+    <!-- Father's fields -->
+    <div class="login-page__form-input-box">
+        <input type="text" name="father" placeholder="Father's Name *" required>
+    </div>
+    <div class="login-page__form-input-box">
+        <input type="text" name="foccupation" placeholder="Father occupation *" required>
+    </div>
+
+    <!-- Mother's fields -->
+    <div class="login-page__form-input-box">
+        <input type="text" name="mother" placeholder="Mother's Name *" required>
+    </div>
+    <div class="login-page__form-input-box">
+        <input type="text" name="moccupation" placeholder="Mother occupation *" required>
+    </div>
+
+    <!-- Email with HTML5 validation -->
+    <div class="login-page__form-input-box">
+        <input type="email" name="email" placeholder="Email *" required>
+    </div>
+
+    <!-- Phone with pattern validation -->
+    <div class="login-page__form-input-box">
+        <input type="tel" name="phone" placeholder="Phone No. *" pattern="[0-9]{10}" title="Please enter exactly 10 digits" required>
+    </div>
+
+    <!-- Gender select -->
+    <div class="login-page__form-input-box">
+        <select class="form-select" id="usergender" name="gender" required>
+            <option value="" disabled selected>Select your Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Others">Others</option>
+        </select>
+    </div>
+
+    <!-- Passport photo - image only -->
+    <div class="mb-3">
+        <label for="photo" class="form-label fw-semibold">Passport Size Photo</label>
+        <input type="file" class="form-control" accept="image/*" name="passport_size_photo" id="photo" required>
+    </div>
+
+    <!-- Electric bill - image only -->
+    <div class="mb-3">
+        <label for="eletricbill" class="form-label fw-semibold">Eletric Bill</label>
+        <input type="file" class="form-control" accept="image/*" name="eletric_bill" id="eletricbill" required>
+    </div>
+
+    <!-- Address fields -->
+    <div class="login-page__form-input-box">
+        <input type="text" name="address" placeholder="Address *" required>
+    </div>
+    <div class="login-page__form-input-box">
+        <input type="text" name="district" placeholder="District *" required>
+    </div>
+    <div class="login-page__form-input-box">
+        <input type="text" name="state" placeholder="State *" required>
+    </div>
+
+    <!-- Pincode validation -->
+    <div class="login-page__form-input-box">
+        <input type="text" name="pincode" placeholder="Pin Code *" pattern="[0-9]{6}" title="6-digit pincode" required>
+    </div>
+
+    <!-- Aadhar fields -->
+    <div class="mb-3">
+        <label for="aadhar_card" class="form-label fw-semibold">Aadhar Card</label>
+        <input type="file" class="form-control" accept="application/pdf,image/*" name="aadhar_card" id="aadhar_card" required>
+    </div>
+    <div class="login-page__form-input-box">
+        <input type="text" name="aadhar" placeholder="Aadhar Number *" pattern="[0-9]{12}" title="12-digit Aadhar number" required>
+    </div>
+
+    <!-- PAN fields -->
+    <div class="mb-3">
+        <label for="pan_card" class="form-label fw-semibold">PAN Card</label>
+        <input type="file" class="form-control" accept="image/*" name="pan_card" id="pan_card" required>
+    </div>
+    <div class="login-page__form-input-box">
+        <input type="text" name="pan" placeholder="PAN Number *" pattern="[A-Z]{5}[0-9]{4}[A-Z]{1}" title="PAN format: ABCDE1234F" required>
+    </div>
+
+    <!-- Passbook - image only -->
+    <div class="mb-3">
+        <label for="passbook" class="form-label fw-semibold">Passbook</label>
+        <input type="file" class="form-control" accept="image/*" name="pass_book" id="passbook" required>
+    </div>
+
+    <!-- Bank account -->
+    <div class="login-page__form-input-box">
+        <input type="text" name="acc_no" placeholder="Bank Account Number *" pattern="[0-9]{9,18}" title="Account number should be 9-18 digits" required>
+    </div>
+
+    <!-- Income certificate - PDF only -->
+    <div class="mb-3">
+        <label for="income" class="form-label fw-semibold">Income Certificate</label>
+        <input type="file" class="form-control" accept="application/pdf" name="income_certificate" id="income" required>
+    </div>
+
+    <!-- Annual income -->
+    <div class="login-page__form-input-box">
+        <input type="text" name="annual_inc" placeholder="Annual Income *" pattern="[0-9]+" title="Numbers only" required>
+    </div>
+
+    <!-- Nationality -->
+    <div class="login-page__form-input-box">
+        <input type="text" name="nationality" placeholder="Nationality *" required>
+    </div>
+
+    <!-- Caste -->
+    <div class="login-page__form-input-box">
+        <select class="form-select" id="usercaste" name="caste" required>
+            <option value="" disabled selected>Select your Caste</option>
+            <option value="ST/SC">ST/SC</option>
+            <option value="OBC">OBC</option>
+            <option value="EWS">EWS</option>
+            <option value="GENERAL">GENERAL</option>
+        </select>
+    </div>
+
+    <!-- Caste certificate -->
+    <div class="mb-3">
+        <label for="castcerti" class="form-label fw-semibold">Cast Certificate</label>
+        <input type="file" class="form-control" name="cast_certificate" id="castcerti" accept="application/pdf,image/*" required>
+    </div>
+                                        {% if newcat.Name == "Education" %}
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" id="edu" name="education" required>
+                                                <option value="" disabled selected>Education Qualification</option>
+                                                     <option value="10th">10th</option>
+                                                     <option value="12th">12th</option>
+                                                     <option value="GRADUATE">GRADUATE</option>
+                                                     <option value="POSTGRADUATE">POST GRADUATE</option>
+                                                    <option value="PHD">PHD</option>
+                                            </select>
+                                        </div>
+                                            <div class="login-page__form-input-box">
+                                            <input type="text" name="enroll" placeholder="enrollment Number *">
+                                            </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="enroll" placeholder="School / University  Name *">
+                                            </div>
+                                        <div class="mb-3">
+                                            <label for="land_own_proof" class="form-label fw-semibold">Recent Marksheet</label>
+                                            <input type="file" class="form-control" name="recent_marksheet_proof" id="recentmarksheet">
+                                         </div>
+                                        <div class="mb-3">
+                                            <label for="land_own_proof" class="form-label fw-semibold">School Leaving Certificate</label>
+                                            <input type="file" class="form-control" name="schl_leaving" id="schoolleaving">
+                                         </div>
+                                        {% endif %}
+                                        {% if newcat.Name == "Agricultural" %}
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" id="farmer_cat" name="farmer_cat" required>
+                                                <option value="" disabled selected>Farmer Category</option>
+                                                     <option value="small">SMALL</option>
+                                                     <option value="marginal">MARGINAL</option>
+                                                     <option value="large">LARGE</option></select>
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" id="farmer_type" name="farmer_type" required>
+                                                <option value="" disabled selected>Farmer Type</option>
+                                                     <option value="individual">INDIVIDUAL</option>
+                                                     <option value="group">GROUP</option>
+                                                     <option value="company">COMPANY</option></select>
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="land_hold" placeholder="Landholding Size (in acres)*">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" name="land_ownership" required>
+                                                <option value="" disabled selected>Land Ownership Type</option>
+                                                     <option value="owned">OWNED</option>
+                                                     <option value="leased">LEASED</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="land_own_proof" class="form-label fw-semibold">Land Ownership Proof</label>
+                                            <input type="file" class="form-control" name="land_ownership_proof" id="land_own_proof">
+                                         </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="land_record" placeholder="Land Record Number (Khasra/Survey Number)*">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" name="crop_type" required>
+                                                <option value="" disabled selected>Crop Type</option>
+                                                     <option value="rabi">RABI</option>
+                                                     <option value="kharif">KHARIF</option>
+                                                     <option value="perennial">PERENNIAL</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="crop_ins" class="form-label fw-semibold">Crop Insurance</label>
+                                            <input type="file" class="form-control" name="crop_insurance" id="crop_ins">
+                                         </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" name="irrigation_type" required>
+                                                <option value="" disabled selected>Irrigation Type</option>
+                                                     <option value="canal">CANAL</option>
+                                                     <option value="borewell">BOREWELL</option>
+                                                     <option value="rainfed">RAINFED</option>
+                                            </select>
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" name="farming_method" required>
+                                                <option value="" disabled selected>Farming Type</option>
+                                                     <option value="organic">ORGANIC</option>
+                                                     <option value="conventional">CONVENTIONAL</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="farming_lisence" class="form-label fw-semibold">Farming License or Certificate</label>
+                                            <input type="file" class="form-control" name="farming_license" id="farming_lisence">
+                                         </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" name="cultivation" required>
+                                                <option value="" disabled selected>Season Of Cultivation Type</option>
+                                                     <option value="monsoon">MONSOON</option>
+                                                     <option value="winter">WINTER</option>
+                                                     <option value="summer">SUMMER</option>
+                                            </select>
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="kcc" placeholder="Kisan Credit Card (KCC) Number *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" name="soil_type" required>
+                                                <option value="" disabled selected>Soil Type</option>
+                                                     <option value="alluvial">ALLUVIAL</option>
+                                                     <option value="black">BLACK</option>
+                                                     <option value="red">RED</option>
+                                                     <option value="laterite">LATERITE</option>
+                                                     <option value="arid">ARID</option>
+                                                     <option value="peaty">PEATY</option>
+                                                     <option value="seline">SALINE</option>
+                                                     <option value="alkaline">ALKALINE</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="soil_health" class="form-label fw-semibold">Soil Health Card</label>
+                                            <input type="file" class="form-control" name="soil_health" id="soil_health">
+                                         </div>
+                                        {% endif %}
+                                        {% if newcat.Name == "Health" %}
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" id="bld" name="blood_group" required>
+                                                <option value="" disabled selected>Blood Group</option>
+                                                     <option value="A+">A+</option>
+                                                     <option value="A-">A-</option>
+                                                     <option value="B+">B+</option>
+                                                     <option value="B-">B-</option>
+                                                     <option value="AB+">AB+</option>
+                                                     <option value="AB-">AB-</option>
+                                                     <option value="O+">O+</option>
+                                                     <option value="O-">O-</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label fw-semibold">Are you disabled?</label>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="dis" id="disYes1" class="disYes1" value="Yes" checked onchange="toggleDisabilityCertificate()">
+                                                <label class="form-check-label" for="disYes1">Yes</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="dis" id="disNo1" class="disNo1" value="No" onchange="toggleDisabilityCertificate()">
+                                                <label class="form-check-label" for="disNo1">No</label>
+                                            </div>
+                                         </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" id="skltp" name="school_type" required>
+                                                <option value="" disabled selected>School Type</option>
+                                                     <option value="Government">Government</option>
+                                                     <option value="Private">Private</option>
+                                                     <option value="Semi-Government">Semi-Government</option></select>
+                                        </div>
+                                        <div class="mb-3 disabilityCertificateDiv">
+                                            <label for="dis_certi" class="form-label fw-semibold">Disability Certificate</label>
+                                            <input type="file" class="form-control" name="dis_certificate" id="dis_certi">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="medicalreport" class="form-label fw-semibold">Recent Medical Report</label>
+                                            <input type="file" class="form-control" name="medical_report" id="medicalreport">
+                                         </div>
+                                        {% endif %}
+                                        {% if newcat.Name == "Financial" %}
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="textation" placeholder="Textation and Financial Records *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="Acnumber" placeholder="Bank Account Number *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="ifsc" placeholder="Bank IFSC Code *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="bank" placeholder="Bank Name *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="branch" placeholder="Bank Branch *">
+                                        </div>
+                                         <div class="login-page__form-input-box">
+                                            <select class="form-select" name="cultivation" required>
+                                                <option value="" disabled selected>Account Type</option>
+                                                     <option value="Saving">Saving</option>
+                                                     <option value="Current">Current</option>
+                                                     <option value="Business">Business</option>
+                                            </select>
+                                        </div>
+                                        {% endif %}
+                                        {% if newcat.Name == "Women" %}
+                                            <div class="login-page__form-input-box">
+                                                <select class="form-select" name="cultivation" id="maritalStatus" required>
+                                                    <option value="" disabled selected>Marital Status</option>
+                                                    <option value="Married">Married</option>
+                                                    <option value="Unmarried">Unmarried</option>
+                                                </select>
+                                            </div>
+                                        <div class="mb-3" id="mrgCertificateDiv" style="display: none;">
+                                            <label for="mrg_certi" class="form-label fw-semibold">Marriage Certificate</label>
+                                            <input type="file" class="form-control" name="merragie_certificate" id="mrg_certi">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="rationnum" placeholder="Ration Card Number *">
+                                        </div>
+                                         <div class="login-page__form-input-box">
+                                            <select class="form-select" id="educ" name="education" required>
+                                                <option value="" disabled selected>Education Qualification</option>
+                                                     <option value="10th">10th</option>
+                                                     <option value="12th">12th</option>
+                                                     <option value="GRADUATE">GRADUATE</option>
+                                                     <option value="POSTGRADUATE">POST GRADUATE</option>
+                                                    <option value="PHD">PHD</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="schl_leaving" class="form-label fw-semibold">School Leaving Certificate</label>
+                                            <input type="file" class="form-control" name="school_leaving" id="schl_leaving">
+                                         </div>
+                                        <div class="mb-3">
+                                            <label for="marksheet" class="form-label fw-semibold">Last Year/Semester Marksheet</label>
+                                            <input type="file" class="form-control" name="marksheet" id="marksheet">
+                                         </div>
+                                        <div class="mb-3">
+                                            <label for="voterid" class="form-label fw-semibold">Voter ID</label>
+                                            <input type="file" class="form-control" name="voterid" id="voterid">
+                                         </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" id="empstatus" name="employment" required>
+                                                <option value="" disabled selected>Employment
+                                                Status</option>
+                                                     <option value="Employed">Employed</option>
+                                                     <option value="Unemployed">Unemployed</option>
+                                                     <option value="Self-Employed">Self-Employed</option>
+                                            </select>
+                                        </div>
+                                        {% endif %}
+                                        {% if newcat.Name == "Children" %}
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="sclname" placeholder="School Name *">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="medicalreport" class="form-label fw-semibold">Birth Certificate</label>
+                                            <input type="file" class="form-control" name="birth_certi" id="birth_certi">
+                                         </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="scladd" placeholder="School Address *">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="child_pic" class="form-label fw-semibold">Child's Photo</label>
+                                            <input type="file" class="form-control" name="child_pic" id="child_pic">
+                                         </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="std" placeholder="Standard *">
+                                        </div>
+                                         <div class="mb-3">
+                                            <label class="form-label fw-semibold">Are you disabled?</label>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="dis" id="disYes" class="disYes" value="Yes" checked onchange="toggleDisabilityCertificate()">
+                                                <label class="form-check-label" for="disYes">Yes</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="dis" id="disNo" class="disNo" value="No" onchange="toggleDisabilityCertificate()">
+                                                <label class="form-check-label" for="disNo">No</label>
+                                            </div>
+                                         </div>
+
+                                        <div class="mb-3 disabilityCertificateDiv">
+                                            <label for="dis_certi1" class="form-label fw-semibold">Disability Certificate</label>
+                                            <input type="file" class="form-control" name="dis_certificate" id="dis_certi1">
+                                        </div>
+                                        {% endif %}
+                                        {% if newcat.Name == "Business" %}
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="businessname" placeholder="Business Name *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="owner_name" placeholder="Owner Name *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" id="businesstype" name="employment" required>
+                                                <option value="" disabled selected>Business
+                                                Type</option>
+                                                     <option value="Employed">Proprietorship</option>
+                                                     <option value="Unemployed">Partnership</option>
+                                                     <option value="Self-Employed">Pvt Ltd.</option>
+                                                     <option value="Self-Employed">Corporation</option>
+                                                     <option value="Self-Employed">Non-Profit</option>
+                                                     <option value="Self-Employed">Limited Liability Companies</option>
+                                            </select>
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="Regisnumber" placeholder="Business Registration Number *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="anl_turn_over" placeholder="Annual Turn Over *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="gst" placeholder="GST Number *">
+                                        </div>
+                                         <div class="mb-3" class="disabilityCertificateDiv">
+                                            <label for="bussiness_pan" class="form-label fw-semibold">Bussiness PAN</label>
+                                            <input type="file" class="form-control" name="bussiness_pan" id="bussiness_pan">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="busiadd" placeholder="Business Address  *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <input type="text" name="numofemp" placeholder="Number of Employees *">
+                                        </div>
+                                        <div class="login-page__form-input-box">
+                                            <select class="form-select" id="industrytype" name="industrytypes" required>
+                                                <option value="" disabled selected>Industry
+                                                Type</option>
+                                                     <option value="Employed">Primary Sector</option>
+                                                     <option value="Unemployed">Secondary Sector</option>
+                                                     <option value="Self-Employed">Tertiary Sector</option>
+                                                     <option value="Self-Employed">Quaternary Sector</option>
+                                                     <option value="Self-Employed">Quinary Sector</option>
+                                            </select>
+                                        </div>
+                                        {% endif %}
+
+
+
+
+    <!--                                    </div>-->
+    <!--                                    <div class="login-page__form-input-box">-->
+    <!--                                        <label for="dob">Enter your Birth Date</label>-->
+    <!--                                        <input type="date" name="dob" placeholder="Address *">-->
+    <!--                                    </div>-->
+
+
+
+                                        <div class="login-page__form-btn-box">
+                                            <button type="submit" class="insuba-btn insuba-btn--base">
+                                                <span>Submit</span>
+                                                <span class="insuba-btn__icon-box">
+                                                    <span class="insuba-btn__icon"><i class="fas fa-arrow-right"></i></span>
+                                                </span>
+                                            </button>
+                                        </div>
+                                    </form>
+                                </div><!--/.register-form -->
+                            </div><!--/.col-lg-6 -->
+                        </div><!--/.login-page__row row -->
+                    </div><!--/.login-page__inner -->
+                </div><!--/.container -->
+            </section><!--/.login-page section-space-top section-space-bottom2 -->
+
+           {% include "footer.html" %}
+
+        </div><!-- /.page-wrapper -->
+
+        <div class="mobile-nav__wrapper">
+            <div class="mobile-nav__overlay mobile-nav__toggler"></div><!-- /.mobile-nav__overlay -->
+            <div class="mobile-nav__content">
+                <span class="mobile-nav__close mobile-nav__toggler"><i class="icon-close"></i></span>
+                <div class="logo-box logo-retina">
+                    <a href="/" aria-label="logo image">
+                        <img src="/static/assets/images/logo-light.png" width="212" alt="" />
+                    </a>
+                </div><!-- /.logo-box -->
+                <div class="mobile-nav__container"></div><!-- /.mobile-nav__container -->
+                <ul class="mobile-nav__contact list-unstyled">
+                    <li>
+                        <span class="mobile-nav__contact__icon"><i class="fa fa-envelope"></i></span>
+                        <a href="mailto:needhelp@insuba.com">needhelp@company.com</a>
+                    </li>
+                    <li>
+                        <span class="mobile-nav__contact__icon"><i class="fa fa-phone-alt"></i></span>
+                        <a href="tel:+9156980036420">+91 5698 0036 420</a>
+                    </li>
+                </ul><!-- /.mobile-nav__contact -->
+                <div class="mobile-nav__social social-links">
+                    <a href="https://facebook.com/">
+                        <span class="social-links__icon">
+                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                            <span class="sr-only">Facebook</span>
+                        </span><!-- /.social-links__icon -->
+                    </a>
+                    <a href="https://pinterest.com/">
+                        <span class="social-links__icon">
+                            <i class="fab fa-pinterest-p" aria-hidden="true"></i>
+                            <span class="sr-only">Pinterest</span>
+                        </span><!-- /.social-links__icon -->
+                    </a>
+                    <a href="https://twitter.com/">
+                        <span class="social-links__icon">
+                            <i class="fab fa-twitter" aria-hidden="true"></i>
+                            <span class="sr-only">Twitter</span>
+                        </span><!-- /.social-links__icon -->
+                    </a>
+                    <a href="https://instagram.com/">
+                        <span class="social-links__icon">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                            <span class="sr-only">Instagram</span>
+                        </span><!-- /.social-links__icon -->
+                    </a>
+                </div><!-- /.mobile-nav__social -->
+            </div><!-- /.mobile-nav__content -->
+        </div><!-- /.mobile-nav__wrapper -->
+        <div class="search-popup">
+            <div class="search-popup__overlay search-toggler"></div>
+            <!-- /.search-popup__overlay -->
+            <div class="search-popup__content">
+                <form role="search" method="get" class="search-popup__form" action="#">
+                    <input type="text" id="search" placeholder="Search Here..." />
+                    <button type="submit" aria-label="search submit" class="insuba-btn insuba-btn--base">
+                        <i class="icon-search"></i>
+                    </button>
+                </form>
+            </div>
+            <!-- /.search-popup__content -->
+        </div>
+        <!-- /.search-popup -->
+
+        <a href="#" data-target="html" class="scroll-to-target scroll-to-top">
+            <span class="scroll-to-top__text">back top</span>
+            <span class="scroll-to-top__wrapper"><span class="scroll-to-top__inner"></span></span>
+        </a>
+
+        <script src="/static/assets/vendors/jquery/jquery-3.7.0.min.js"></script>
+        <script src="/static/assets/vendors/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="/static/assets/vendors/bootstrap-select/bootstrap-select.min.js"></script>
+        <script src="/static/assets/vendors/jarallax/jarallax.min.js"></script>
+        <script src="/static/assets/vendors/jquery-ui/jquery-ui.js"></script>
+        <script src="/static/assets/vendors/jquery-ajaxchimp/jquery.ajaxchimp.min.js"></script>
+        <script src="/static/assets/vendors/jquery-appear/jquery.appear.min.js"></script>
+        <script src="/static/assets/vendors/jquery-circle-progress/jquery.circle-progress.min.js"></script>
+        <script src="/static/assets/vendors/jquery-magnific-popup/jquery.magnific-popup.min.js"></script>
+        <script src="/static/assets/vendors/jquery-validate/jquery.validate.min.js"></script>
+        <script src="/static/assets/vendors/nouislider/nouislider.min.js"></script>
+        <script src="/static/assets/vendors/ion.rangeSlider/js/ion.rangeSlider.min.js"></script>
+        <script src="/static/assets/vendors/tiny-slider/tiny-slider.js"></script>
+        <script src="/static/assets/vendors/wnumb/wNumb.min.js"></script>
+        <script src="/static/assets/vendors/owl-carousel/js/owl.carousel.min.js"></script>
+        <script src="/static/assets/vendors/wow/wow.js"></script>
+        <script src="/static/assets/vendors/imagesloaded/imagesloaded.min.js"></script>
+        <script src="/static/assets/vendors/isotope/isotope.js"></script>
+        <script src="/static/assets/vendors/countdown/countdown.min.js"></script>
+        <script src="/static/assets/vendors/jquery-circleType/jquery.circleType.js"></script>
+        <script src="/static/assets/vendors/jquery-lettering/jquery.lettering.min.js"></script>
+        <script src="/static/assets/vendors/chart/chart.js"></script>
+        <!-- template js -->
+        <script src="/static/assets/js/insuba.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    // Get the form element
+    const form = document.querySelector('.login-page__form');
+
+    // Add submit event listener
+    form.addEventListener('submit', function(event) {
+        if (!validateForm()) {
+            event.preventDefault(); // Prevent form submission if validation fails
+        }
+    });
+
+    // Validation functions
+    function validateForm() {
+        let isValid = true;
+
+        // Validate Phone Number (10 digits)
+        const phoneInput = form.querySelector('input[name="phone"]');
+        if (phoneInput && !validatePhone(phoneInput.value)) {
+            showError(phoneInput, 'Please enter a valid 10-digit phone number');
+            isValid = false;
+        }
+
+        // Validate Email
+        const emailInput = form.querySelector('input[name="email"]');
+        if (emailInput && !validateEmail(emailInput.value)) {
+            showError(emailInput, 'Please enter a valid email address');
+            isValid = false;
+        }
+
+        // Validate Aadhar Number (12 digits)
+        const aadharInput = form.querySelector('input[name="aadhar"]');
+        if (aadharInput && !validateAadhar(aadharInput.value)) {
+            showError(aadharInput, 'Please enter a valid 12-digit Aadhar number');
+            isValid = false;
+        }
+
+        // Validate PAN Number (10 characters, specific format)
+        const panInput = form.querySelector('input[name="pan"]');
+        if (panInput && !validatePAN(panInput.value)) {
+            showError(panInput, 'Please enter a valid PAN number (e.g., ABCDE1234F)');
+            isValid = false;
+        }
+
+        // Validate Pincode (6 digits)
+        const pincodeInput = form.querySelector('input[name="pincode"]');
+        if (pincodeInput && !validatePincode(pincodeInput.value)) {
+            showError(pincodeInput, 'Please enter a valid 6-digit pincode');
+            isValid = false;
+        }
+
+        // Validate Bank Account Number (minimum 9 digits)
+        const accNoInput = form.querySelector('input[name="acc_no"]');
+        if (accNoInput && !validateAccountNumber(accNoInput.value)) {
+            showError(accNoInput, 'Please enter a valid account number (minimum 9 digits)');
+            isValid = false;
+        }
+
+        // Validate Annual Income (numeric)
+        const annualIncInput = form.querySelector('input[name="annual_inc"]');
+        if (annualIncInput && !validateNumeric(annualIncInput.value)) {
+            showError(annualIncInput, 'Please enter a valid numeric value');
+            isValid = false;
+        }
+
+        // Validate Enrollment Number (if exists)
+        const enrollInput = form.querySelector('input[name="enroll"]');
+        if (enrollInput && enrollInput.value.trim() === '') {
+            showError(enrollInput, 'Enrollment number is required');
+            isValid = false;
+        }
+
+        // Validate Landholding Size (numeric)
+        const landHoldInput = form.querySelector('input[name="land_hold"]');
+        if (landHoldInput && !validateNumeric(landHoldInput.value)) {
+            showError(landHoldInput, 'Please enter a valid numeric value');
+            isValid = false;
+        }
+
+        // Validate KCC Number (if exists)
+        const kccInput = form.querySelector('input[name="kcc"]');
+        if (kccInput && kccInput.value.trim() === '') {
+            showError(kccInput, 'KCC number is required');
+            isValid = false;
+        }
+
+        // Validate IFSC Code (11 characters)
+        const ifscInput = form.querySelector('input[name="ifsc"]');
+        if (ifscInput && !validateIFSC(ifscInput.value)) {
+            showError(ifscInput, 'Please enter a valid 11-character IFSC code');
+            isValid = false;
+        }
+
+        // Validate GST Number (15 characters)
+        const gstInput = form.querySelector('input[name="gst"]');
+        if (gstInput && !validateGST(gstInput.value)) {
+            showError(gstInput, 'Please enter a valid 15-digit GST number');
+            isValid = false;
+        }
+
+        // Validate all required fields
+        const requiredInputs = form.querySelectorAll('input[required], select[required]');
+        requiredInputs.forEach(input => {
+            if (input.value.trim() === '') {
+                const fieldName = input.name.replace(/_/g, ' ');
+                showError(input, ${fieldName} is required);
+                isValid = false;
+            }
+        });
+
+        return isValid;
+    }
+
+    // Individual validation functions
+    function validatePhone(phone) {
+        return /^[0-9]{10}$/.test(phone);
+    }
+
+    function validateEmail(email) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    function validateAadhar(aadhar) {
+        return /^[0-9]{12}$/.test(aadhar);
+    }
+
+    function validatePAN(pan) {
+        return /^[A-Z]{5}[0-9]{4}[A-Z]{1}$/.test(pan);
+    }
+
+    function validatePincode(pincode) {
+        return /^[0-9]{6}$/.test(pincode);
+    }
+
+    function validateAccountNumber(accNo) {
+        return /^[0-9]{9,18}$/.test(accNo);
+    }
+
+    function validateNumeric(value) {
+        return /^[0-9]+(\.[0-9]+)?$/.test(value);
+    }
+
+    function validateIFSC(ifsc) {
+        return /^[A-Z]{4}0[A-Z0-9]{6}$/.test(ifsc);
+    }
+
+    function validateGST(gst) {
+        return /^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$/.test(gst);
+    }
+
+    // Show error message
+    function showError(input, message) {
+        const formInputBox = input.closest('.login-page__form-input-box, .mb-3');
+        if (!formInputBox) return;
+
+        // Remove existing error if any
+        const existingError = formInputBox.querySelector('.error-message');
+        if (existingError) {
+            existingError.remove();
+        }
+
+        // Add error class to input
+        input.classList.add('error');
+
+        // Create and append error message
+        const errorElement = document.createElement('div');
+        errorElement.className = 'error-message';
+        errorElement.style.color = 'red';
+        errorElement.style.fontSize = '0.8rem';
+        errorElement.style.marginTop = '5px';
+        errorElement.textContent = message;
+
+        formInputBox.appendChild(errorElement);
+
+        // Focus on the input field
+        input.focus();
+    }
+
+    // Add input event listeners for real-time validation
+    const phoneInput = form.querySelector('input[name="phone"]');
+    if (phoneInput) {
+        phoneInput.addEventListener('input', function() {
+            if (this.value && !validatePhone(this.value)) {
+                showError(this, 'Please enter a valid 10-digit phone number');
+            } else {
+                clearError(this);
+            }
+        });
+    }
+
+    const emailInput = form.querySelector('input[name="email"]');
+    if (emailInput) {
+        emailInput.addEventListener('input', function() {
+            if (this.value && !validateEmail(this.value)) {
+                showError(this, 'Please enter a valid email address');
+            } else {
+                clearError(this);
+            }
+        });
+    }
+
+    const aadharInput = form.querySelector('input[name="aadhar"]');
+    if (aadharInput) {
+        aadharInput.addEventListener('input', function() {
+            if (this.value && !validateAadhar(this.value)) {
+                showError(this, 'Please enter a valid 12-digit Aadhar number');
+            } else {
+                clearError(this);
+            }
+        });
+    }
+
+    const panInput = form.querySelector('input[name="pan"]');
+    if (panInput) {
+        panInput.addEventListener('input', function() {
+            if (this.value && !validatePAN(this.value)) {
+                showError(this, 'Please enter a valid PAN number (e.g., ABCDE1234F)');
+            } else {
+                clearError(this);
+            }
+        });
+    }
+
+    // Clear error function
+    function clearError(input) {
+        const formInputBox = input.closest('.login-page__form-input-box, .mb-3');
+        if (!formInputBox) return;
+
+        input.classList.remove('error');
+        const errorElement = formInputBox.querySelector('.error-message');
+        if (errorElement) {
+            errorElement.remove();
+        }
+    }
+
+    // Toggle disability certificate field based on radio button selection
+    function toggleDisabilityCertificate() {
+        const disabilityYes = document.querySelector('input[name="dis"][value="Yes"]');
+        const disabilityNo = document.querySelector('input[name="dis"][value="No"]');
+        const disabilityCertDiv = document.querySelector('.disabilityCertificateDiv');
+
+        if (disabilityYes && disabilityNo && disabilityCertDiv) {
+            if (disabilityYes.checked) {
+                disabilityCertDiv.style.display = 'block';
+            } else {
+                disabilityCertDiv.style.display = 'none';
+            }
+        }
+    }
+
+    // Toggle marriage certificate field based on marital status
+    const maritalStatusSelect = document.getElementById('maritalStatus');
+    if (maritalStatusSelect) {
+        maritalStatusSelect.addEventListener('change', function() {
+            const mrgCertificateDiv = document.getElementById('mrgCertificateDiv');
+            if (this.value === 'Married') {
+                mrgCertificateDiv.style.display = 'block';
+            } else {
+                mrgCertificateDiv.style.display = 'none';
+            }
+        });
+    }
+
+    // Initialize any toggles on page load
+    toggleDisabilityCertificate();
+});
+
+        function toggleDisabilityCertificate() {
+            let isDisabled = document.getElementByClassName("disYes").checked;
+            let certificateDiv = document.getElementByClassName("disabilityCertificateDiv");
+
+            if (isDisabled) {
+                certificateDiv.style.display = "block";
+            } else {
+                certificateDiv.style.display = "none";
+            }
+        }
+
+        // Call the function initially to apply correct visibility on page load
+        toggleDisabilityCertificate();
+        document.getElementById("maritalStatus").addEventListener("change", function () {
+        const selected = this.value;
+        const certificateDiv = document.getElementById("mrgCertificateDiv");
+
+        if (selected === "Married") {
+            certificateDiv.style.display = "block";
+        } else {
+            certificateDiv.style.display = "none";
+        }
+    });
+
+    </script>
+    <script>
+        // Function to toggle disability certificate field visibility
+function toggleDisabilityCertificate() {
+    // Get the radio buttons and certificate div
+    const disYes = document.getElementById('disYes');
+    const disNo = document.getElementById('disNo');
+    const certificateDiv = document.querySelector('.disabilityCertificateDiv');
+
+    // Check which radio button is selected
+    if (disYes.checked) {
+        certificateDiv.style.display = 'block'; // Show if disabled
+    } else if (disNo.checked) {
+        certificateDiv.style.display = 'none'; // Hide if not disabled
+    }
+}
+
+// Initialize the visibility when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    toggleDisabilityCertificate(); // Set initial state
+
+    // Add event listeners to both radio buttons
+    document.getElementById('disYes').addEventListener('change', toggleDisabilityCertificate);
+    document.getElementById('disNo').addEventListener('change', toggleDisabilityCertificate);
+});
+
+// Optional: Form validation to ensure certificate is uploaded if disabled
+function validateForm() {
+    const disYes = document.getElementById('disYes');
+    const certificateInput = document.getElementById('dis_certi1');
+
+    if (disYes.checked && certificateInput.files.length === 0) {
+        alert('Please upload your disability certificate');
+        return false;
+    }
+    return true;
+}
+
+// Add this to your form's onsubmit handler:
+// <form onsubmit="return validateForm()" ... >
+    </script>
+    <script>
+function validateForm() {
+    // Clear previous errors
+    document.getElementById('form-errors').innerHTML = '';
+    let isValid = true;
+
+    // Additional validation that can't be done with HTML5 attributes
+    const phone = document.querySelector('input[name="phone"]').value;
+    if (!/^\d{10}$/.test(phone)) {
+        showError("Phone number must be exactly 10 digits");
+        isValid = false;
+    }
+
+    const aadhar = document.querySelector('input[name="aadhar"]').value;
+    if (!/^\d{12}$/.test(aadhar)) {
+        showError("Aadhar number must be exactly 12 digits");
+        isValid = false;
+    }
+
+    const pan = document.querySelector('input[name="pan"]').value;
+    if (!/^[A-Z]{5}\d{4}[A-Z]{1}$/.test(pan)) {
+        showError("PAN must be in the format ABCDE1234F");
+        isValid = false;
+    }
+
+    // File type validation
+    const passportPhoto = document.getElementById('photo');
+    if (passportPhoto.files.length > 0) {
+        const file = passportPhoto.files[0];
+        if (!file.type.match('image.*')) {
+            showError("Passport photo must be an image file");
+            isValid = false;
+        }
+    }
+
+    const aadharFile = document.getElementById('aadhar_card');
+    if (aadharFile.files.length > 0) {
+        const file = aadharFile.files[0];
+        if (!file.type.match('application/pdf') && !file.type.match('image.*')) {
+            showError("Aadhar card must be PDF or image");
+            isValid = false;
+        }
+    }
+
+    // Add more validations as needed
+
+    return isValid;
+}
+
+function showError(message) {
+    const errorDiv = document.getElementById('form-errors');
+    errorDiv.innerHTML += `<p>${message}</p>`;
+}
+
+// For conditional fields (like disability certificate)
+function toggleDisabilityCertificate() {
+    const isDisabled = document.querySelector('input[name="dis"]:checked').value === "Yes";
+    document.querySelector('.disabilityCertificateDiv').style.display = isDisabled ? 'block' : 'none';
+    if (!isDisabled) {
+        document.getElementById('dis_certi').value = '';
+    }
+}
+
+// For marital status in Women section
+if (document.getElementById('maritalStatus')) {
+    document.getElementById('maritalStatus').addEventListener('change', function() {
+        const showCert = this.value === "Married";
+        document.getElementById('mrgCertificateDiv').style.display = showCert ? 'block' : 'none';
+        if (!showCert) {
+            document.getElementById('mrg_certi').value = '';
+        }
+    });
+}
+</script>
+    <script>
+// Function to toggle disability certificate visibility
+function toggleDisabilityCertificate() {
+    // Get the selected radio button value
+    const isDisabled = document.querySelector('input[name="dis"]:checked').value === "Yes";
+
+    // Get the disability certificate div
+    const disabilityCertDiv = document.querySelector('.disabilityCertificateDiv');
+
+    // Toggle visibility based on selection
+    if (isDisabled) {
+        disabilityCertDiv.style.display = 'block';
+    } else {
+        disabilityCertDiv.style.display = 'none';
+        // Clear the file input if disabled is "No"
+        document.getElementById('dis_certi').value = '';
+    }
+}
+
+// Initialize the state when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    // Hide the certificate div initially (will be shown if "Yes" is checked)
+    const disabilityCertDiv = document.querySelector('.disabilityCertificateDiv');
+    disabilityCertDiv.style.display = 'none';
+
+    // Call the function to set initial state
+    toggleDisabilityCertificate();
+});
+</script>
+    <script>
+// Function to toggle disability certificate visibility
+function toggleDisabilityCertificate() {
+    // Get the selected radio button value
+    const isDisabled = document.querySelector('input[name="dis"]:checked').value === "Yes";
+
+    // Get the disability certificate div (using the unique ID of the file input)
+    const disabilityCertDiv = document.getElementById('dis_certi1').parentElement;
+
+    // Toggle visibility based on selection
+    if (isDisabled) {
+        disabilityCertDiv.style.display = 'block';
+    } else {
+        disabilityCertDiv.style.display = 'none';
+        // Clear the file input if disabled is "No"
+        document.getElementById('dis_certi1').value = '';
+    }
+}
+
+// Initialize the state when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    // Hide the certificate div initially (will be shown if "Yes" is checked)
+    const disabilityCertDiv = document.getElementById('dis_certi1').parentElement;
+    disabilityCertDiv.style.display = 'none';
+
+    // Call the function to set initial state
+    toggleDisabilityCertificate();
+});
+</script>
+    </body>
+
+
+    <!-- Mirrored from bracketweb.com/insuba-html/login by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 20 Feb 2025 08:12:15 GMT -->
+    </html>

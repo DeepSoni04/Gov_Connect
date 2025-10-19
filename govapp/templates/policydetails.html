@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policy Details || GovConnect || Connect Citizens To Government</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2>Policy Details</h2>
+
+        <!-- Policy Details Section -->
+        <div id="policyDetails">
+            <!-- Policy data will be populated here by JavaScript -->
+        </div>
+
+        <!-- Go Back Button -->
+        <a href="javascript:history.back()" class="btn btn-secondary mt-4">Go Back</a>
+    </div>
+
+    <script>
+        // Get the query parameter 'id' from the URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const policyId = urlParams.get('id');
+
+        if (policyId) {
+            // Normally, you would fetch data from the server using this ID.
+            // For demonstration, we'll use a placeholder policy object.
+
+            // Example policy data (in a real app, this would be fetched from your server)
+            const policyData = {
+                "id": policyId,
+                "name": "John Doe",
+                "father": "James Doe",
+                "mother": "Jane Doe",
+                "phone": "1234567890",
+                "email": "john.doe@example.com",
+                "aadhar": "1234 5678 9101",
+                "address": "123 Main St",
+                "district": "District X",
+                "state": "State Y",
+                "pincode": "123456",
+                "passport_size_photo": "https://example.com/photo.jpg",
+                "aadhar_card": "https://example.com/aadhar.jpg",
+                "pan_card": "https://example.com/pan.jpg",
+                "pass_book": "https://example.com/passbook.jpg"
+            };
+
+            // Populate the policy details section with the policy data
+            const policyDetailsHTML = `
+                <h5><strong>Name:</strong> ${policyData.name}</h5>
+                <p><strong>Father:</strong> ${policyData.father}</p>
+                <p><strong>Mother:</strong> ${policyData.mother}</p>
+                <p><strong>Phone:</strong> ${policyData.phone}</p>
+                <p><strong>Email:</strong> ${policyData.email}</p>
+                <p><strong>Aadhar:</strong> ${policyData.aadhar}</p>
+                <p><strong>Address:</strong> ${policyData.address}</p>
+                <p><strong>District:</strong> ${policyData.district}</p>
+                <p><strong>State:</strong> ${policyData.state}</p>
+                <p><strong>Pincode:</strong> ${policyData.pincode}</p>
+
+                <p><strong>Documents:</strong></p>
+                ${policyData.passport_size_photo ? `<p><a href="${policyData.passport_size_photo}" target="_blank">Passport Photo</a></p>` : ''}
+                ${policyData.aadhar_card ? `<p><a href="${policyData.aadhar_card}" target="_blank">Aadhar Card</a></p>` : ''}
+                ${policyData.pan_card ? `<p><a href="${policyData.pan_card}" target="_blank">PAN Card</a></p>` : ''}
+                ${policyData.pass_book ? `<p><a href="${policyData.pass_book}" target="_blank">Passbook</a></p>` : ''}
+            `;
+
+            document.getElementById('policyDetails').innerHTML = policyDetailsHTML;
+        } else {
+            document.getElementById('policyDetails').innerHTML = "<p>Policy not found.</p>";
+        }
+    </script>
+</body>
+</html>
